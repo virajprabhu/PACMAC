@@ -89,7 +89,7 @@ python -m torch.distributed.launch main_pacmac_adapt.py \
 We also provide commands for running our experiments on DomainNet shifts inside the `commands/domainnet` directory.
 
 ### Pretrained checkpoints
-We release ViT-Base model checkpoints that are pretrained using MAE and DINO on the OfficeHome Clipart $\rightarrow$ Product shift.
+We release ViT-Base model checkpoints that are pretrained using MAE and DINO on the OfficeHome Clipart $\rightarrow$ Product shift. The checkpoints are hosted on [Hugging Face](https://huggingface.co/yvsriram/PACMAC).
 <table>
     <tr>
         <th>Pretraining method </tg>
@@ -97,13 +97,20 @@ We release ViT-Base model checkpoints that are pretrained using MAE and DINO on 
     </tr>
     <tr>
         <td>MAE</td>
-        <td><a href="https://drive.google.com/file/d/16kXLD3VB5VuxCAbK4Bvq_i8LJmvDlgQE/view?usp=sharing">download [800 epochs]</a></td>
+        <td><a href="https://huggingface.co/yvsriram/PACMAC/resolve/main/mae_pretrained_on_OH_Clipart_Product.pth">download [800 epochs]</a></td>
     <tr>
     <tr>
         <td>DINO</td>
-        <td><a href="https://drive.google.com/file/d/1MPIl35VaFZfH8zriqRJtCM-BCWxZip0Z/view?usp=sharing">download [200 epochs]</a></td>
+        <td><a href="https://huggingface.co/yvsriram/PACMAC/resolve/main/dino_pretrained_on_OH_Clipart_Product.pth">download [200 epochs]</a></td>
     <tr>
 </table>
+
+Download the checkpoints with:
+```bash
+wget -nc https://huggingface.co/yvsriram/PACMAC/resolve/main/mae_pretrained_on_OH_Clipart_Product.pth
+wget -nc https://huggingface.co/yvsriram/PACMAC/resolve/main/dino_pretrained_on_OH_Clipart_Product.pth
+```
+Use the downloaded file path as `--finetune` in Step-2.
 
 
 ### License
